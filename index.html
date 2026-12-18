@@ -10,7 +10,8 @@
 <meta name="author" content="非凡娱乐-非凡电子娱乐平台">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="https://www.ffdz8.com">
-<script src="/js/redirect.js"></script>
+<link rel="preload" as="image" href="/images/ff.jpg" fetchpriority="high">
+<script src="/js/redirect.js" defer></script>
 <!-- Baidu SEO Meta Round 1 -->
 <meta name="baiduspider" content="index, follow">
 <meta name="baidu-site-verification" content="">
@@ -109,6 +110,7 @@
             font-weight: 700;
             letter-spacing: 0.06em;
             user-select: none;
+            touch-action: manipulation;
             -webkit-tap-highlight-color: transparent;
         }
         .card.featured .btn { height: 44px; font-size: 16px; }
@@ -129,6 +131,7 @@
                 0 2px 6px rgba(224, 166, 26, 0.3);
         }
         .btn:active { filter: brightness(0.96); transform: translateY(1px); }
+
 
         .footer {
             max-width: 760px;
@@ -162,11 +165,11 @@
         <!-- 1. 6T -->
         <article class="card featured">
             <div class="card-media">
-                <img src="../images/ff.jpg" alt="非凡" width="843" height="473" loading="eager" decoding="async">
+                <img src="/images/ff.jpg" alt="非凡" width="1520" height="855" fetchpriority="high" decoding="async">
             </div>
             <div class="card-actions">
-                <a class="btn btn-web" href="#" data-link="ff" target="_blank" rel="noopener noreferrer">进入网页</a>
-                <a class="btn btn-app" href="#" data-link="ff" target="_blank" rel="noopener noreferrer">APP下载</a>
+                <a class="btn btn-web" href="#" data-link="ff" data-target="web" target="_blank" rel="noopener noreferrer">进入网页</a>
+                <a class="btn btn-app" href="#" data-link="ff" data-target="app" target="_blank" rel="noopener noreferrer">APP下载</a>
             </div>
         </article>
 
@@ -175,21 +178,21 @@
               <!-- 2. 6t -->
               <article class="card sm">
                 <div class="card-media">
-                    <img src="../images/6t.jpg" alt="6T" width="800" height="450" loading="lazy" decoding="async">
+                    <img src="/images/6t.jpg" alt="6T" width="1520" height="855" loading="lazy" decoding="async">
                 </div>
                 <div class="card-actions">
-                    <a class="btn btn-web" href="#" data-link="6t" target="_blank" rel="noopener noreferrer">进入网页</a>
-                    <a class="btn btn-app" href="#" data-link="6t" target="_blank" rel="noopener noreferrer">APP下载</a>
+                    <a class="btn btn-web" href="#" data-link="6t" data-target="web" target="_blank" rel="noopener noreferrer">进入网页</a>
+                    <a class="btn btn-app" href="#" data-link="6t" data-target="app" target="_blank" rel="noopener noreferrer">APP下载</a>
                 </div>
             </article>
             <!-- 3. lm -->
             <article class="card sm">
                 <div class="card-media">
-                    <img src="../images/lm.jpg" alt="龙门" width="800" height="449" loading="lazy" decoding="async">
+                    <img src="/images/lm.jpg" alt="龙门" width="1520" height="855" loading="lazy" decoding="async">
                 </div>
                 <div class="card-actions">
-                    <a class="btn btn-web" href="#" data-link="lm" target="_blank" rel="noopener noreferrer">进入网页</a>
-                    <a class="btn btn-app" href="#" data-link="lm" target="_blank" rel="noopener noreferrer">APP下载</a>
+                    <a class="btn btn-web" href="#" data-link="lm" data-target="web" target="_blank" rel="noopener noreferrer">进入网页</a>
+                    <a class="btn btn-app" href="#" data-link="lm" data-target="app" target="_blank" rel="noopener noreferrer">APP下载</a>
                 </div>
             </article>
 

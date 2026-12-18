@@ -100,6 +100,51 @@
             background: #0a1e3d;
         }
 
+        .card-address {
+            padding: 0 10px 10px;
+            background: #0a1e3d;
+        }
+        .btn-address {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            width: 100%;
+            height: 46px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            color: #ffffff;
+            background: linear-gradient(180deg, #b8292f 0%, #961b20 50%, #731115 100%);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            box-shadow:
+                inset 0 1px 0 rgba(255, 255, 255, 0.25),
+                0 2px 8px rgba(0, 0, 0, 0.4);
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+            transition: transform 0.15s ease, filter 0.15s ease;
+        }
+        .btn-address span {
+            font-size: 17px;
+            font-weight: 900;
+            color: #ffffff;
+            letter-spacing: 0.04em;
+        }
+        .btn-address:active {
+            filter: brightness(0.92);
+            transform: translateY(1px);
+        }
+        .btn-address:focus-visible {
+            outline: 3px solid #fff;
+            outline-offset: 2px;
+        }
+        @media (hover: hover) {
+            .btn-address:hover {
+                filter: brightness(1.1);
+            }
+        }
+
         .btn {
             display: flex;
             align-items: center;
@@ -170,6 +215,11 @@
             <div class="card-actions">
                 <a class="btn btn-web" href="#" data-link="ff" data-target="web" target="_blank" rel="noopener noreferrer">进入网页</a>
                 <a class="btn btn-app" href="#" data-link="ff" data-target="app" target="_blank" rel="noopener noreferrer">APP下载</a>
+            </div>
+            <div class="card-address">
+                <a class="btn-address" href="https://www.ffdz8.com/" target="_blank" rel="noopener noreferrer">
+                    永久地址：<span>ffdz8.com</span>
+                </a>
             </div>
         </article>
 

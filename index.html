@@ -3,21 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>非凡电子官方网站 | 非凡电子娱乐平台 | 电子游戏平台 - Feifan </title>
-<!-- SEO Meta Tags Round 1 -->
-<meta name="description" content="非凡电子官方网站（Feifan Electronics）致力于打造面向全球用户的综合数字娱乐服务平台，融合体育赛事直播、热门电竞、在线娱乐及多元化互动内容，提供便捷、稳定、流畅的一站式服务体验。以专业服务为核心，持续丰富平台内容，畅享非凡数字娱乐新体验。">
-<meta name="keywords" content="非凡电子,非凡电子官方网站,非凡电子娱乐平台">
-<meta name="author" content="非凡电子官方网站 | 非凡电子娱乐平台 | 电子游戏平台 - Feifan ">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-<link rel="canonical" href="https://www.ffdz8.com">
-<link rel="apple-touch-icon" href="/favicon.ico">
-<link rel="preload" as="image" href="/images/ff.jpg" fetchpriority="high">
-<script src="/js/redirect.js" defer></script>
-<!-- Baidu SEO Meta Round 1 -->
-<meta name="baiduspider" content="index, follow">
-<meta name="baidu-site-verification" content="">
-<!-- 百度主动推送：请将 content 替换为您的百度推送 token -->
-<meta name="baidu-push-token" content="">
+    <title>非凡电子官方网站 | 非凡电子娱乐平台 | Feifan</title>
+    <meta name="description" content="非凡电子官方网站（Feifan Electronics）致力于打造面向全球用户的综合数字娱乐服务平台，融合体育赛事直播、热门电竞、在线娱乐及多元化互动内容，提供便捷、稳定、流畅的一站式服务体验。">
+    <meta name="keywords" content="非凡电子,非凡电子官方网站,非凡电子娱乐平台">
+    <meta name="author" content="非凡电子官方网站">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#0a1e3d">
+    <link rel="canonical" href="https://www.ffdz8.com/">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/favicon.ico">
+    <link rel="preload" as="image" href="/images/ff.jpg" fetchpriority="high">
+    <script src="/js/redirect.js" defer></script>
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         html, body {
@@ -86,10 +82,14 @@
         .card-media {
             line-height: 0;
             background: #071628;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
         }
         .card-media img {
             width: 100%;
             height: auto;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
             vertical-align: top;
         }
 
@@ -122,9 +122,10 @@
             box-shadow:
                 inset 0 1px 0 rgba(255, 255, 255, 0.25),
                 0 2px 8px rgba(0, 0, 0, 0.4);
+            cursor: pointer;
             user-select: none;
             -webkit-tap-highlight-color: transparent;
-            transition: transform 0.15s ease, filter 0.15s ease;
+            transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
         }
         .btn-address span {
             font-size: 17px;
@@ -158,6 +159,8 @@
             user-select: none;
             touch-action: manipulation;
             -webkit-tap-highlight-color: transparent;
+            cursor: pointer;
+            transition: transform 0.15s ease, filter 0.15s ease;
         }
         .card.featured .btn { height: 44px; font-size: 16px; }
         .card.sm .btn { height: 36px; font-size: 14px; }
@@ -177,13 +180,20 @@
                 0 2px 6px rgba(224, 166, 26, 0.3);
         }
         .btn:active { filter: brightness(0.96); transform: translateY(1px); }
+        .btn:focus-visible {
+            outline: 3px solid #fff;
+            outline-offset: 2px;
+        }
+        @media (hover: hover) {
+            .btn:hover { filter: brightness(1.08); }
+        }
 
 
         .footer {
             max-width: 760px;
             margin: 28px auto 0;
             text-align: center;
-            color: rgba(255, 255, 255, 0.28);
+            color: rgba(255, 255, 255, 0.68);
             font-size: 11px;
             line-height: 1.5;
         }
@@ -197,6 +207,13 @@
             }
             .card.featured .btn,
             .card.sm .btn { height: 44px; font-size: 15px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .btn-address,
+            .btn {
+                transition: none;
+            }
         }
     </style>
 </head>

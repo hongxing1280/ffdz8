@@ -3,16 +3,16 @@
 
   var LINK_CONFIG = {
     lm: {
-      web: "https://www.pkdmu.com/",
-      app: "https://www.wesksf.com/"
+      web: "https://www.qegofl.com/",
+      app: "https://www.wajicl.com/"
     },
     "6t": {
       web: "https://www.vunhcr.com/",
-      app: "https://www.yghbsl.com/"
+      app: "https://www.rufozr.com/"
     },
     ff: {
-      web: "https://www.yghbsl.com/",
-      app: "https://www.pkdmu.com/"
+      web: "https://www.vunhcr.com/",
+      app: "https://www.wajicl.com/"
     }
   };
 
